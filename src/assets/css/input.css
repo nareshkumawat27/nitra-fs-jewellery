@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Nunito Sans', sans-serif;
+  }
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+/* .container-fluid {
+  width: 100%;
+  max-width: 1270px;
+  margin: 0 auto;
+} */
+
+.ourPromise-carousel.owl-carousel .owl-nav button.owl-next,
+.ourPromise-carousel.owl-carousel .owl-nav button.owl-prev,
+.product-swiper .swiper-button-next,
+.product-swiper .swiper-button-prev {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #AEAEAE;
+  background: #fff;
+}
+
+.ourPromise-carousel.owl-carousel .owl-nav button.owl-next {
+  right: 0px;
+}
+
+.ourPromise-carousel.owl-carousel .owl-nav button.owl-prev {
+  left: 0px;
+}
+
+.product-swiper .swiper-button-next,
+.product-swiper .swiper-button-prev {
+  margin: 0;
+  color: #1F5F77;
+}
+
+.product-swiper .swiper-button-next {
+  right: 10px;
+}
+
+.product-swiper .swiper-button-prev {
+  left: 10px;
+}
+
+.product-swiper .swiper-button-next .swiper-navigation-icon,
+.product-swiper .swiper-button-prev .swiper-navigation-icon {
+  display: none;
+}
+
+.product-swiper .swiper-slide.swiper-slide-thumb-active img {
+  border: 1px solid #1F5F77;
+}
+
+@media screen and (max-width: 768px) {
+
+  .ourPromise-carousel.owl-carousel .owl-nav button.owl-next,
+  .ourPromise-carousel.owl-carousel .owl-nav button.owl-prev,
+  .product-swiper .swiper-button-next,
+  .product-swiper .swiper-button-prev {
+    width: 28px;
+    height: 28px;
+    font-size: 12px;
+  }
+
+  .product-swiper .swiper-button-next {
+    right: 0;
+  }
+
+  .product-swiper .swiper-button-prev {
+    left: 0;
+  }
+}
